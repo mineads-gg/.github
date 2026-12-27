@@ -1,7 +1,5 @@
-## Hi 👋, we are MineAds
+# MineAds
 
-🙋‍️ Who we are - MineAds is the ultimate analytics platform for Minecraft server owners.
+MineAds collected analytics for Minecraft server owners. The [MineAds Monitor repository](https://github.com/mineads-gg/mineads-monitor) is archived.
 
-🌈 Chat with us - Join our [Discord Community](https://mineads.gg/discord)
-
-👩‍💻 Useful resources - [Website](https://mineads.gg), [Modrinth](https://modrinth.com/plugin/mineads-monitor), [Documentation](https://mineads.gg/docs)
+The [previous plugin releases](https://modrinth.com/plugin/mineads-monitor) are available for historical reference. Before you set up a server, check with a maintainer that you have a supported plugin and an active service.
